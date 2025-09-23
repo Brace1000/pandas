@@ -11,7 +11,7 @@ Through these exercises, you’ll learn how to:
 
 * Work with real-world datasets
 
-* Handle missing values
+<!-- * Handle missing values -->
 
 * Perform exploratory data analysis (EDA)
 
